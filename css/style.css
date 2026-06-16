@@ -1,0 +1,39 @@
+@import url('https://fonts.googleapis.com/css2?family=Aladin&family=Moo+Lah+Lah&display=swap');
+
+
+#animate {background-color: rgb(154, 205, 220);animation: slideAndColor 4s ease-in-out infinite;}
+
+@keyframes slideAndColor {0% {  transform: translateX(-100%);  background-color: rgb(154, 205, 220);  color: black; }
+  50% {  transform: translateX(0);  background-color: rgb(14, 72, 93);  color: azure; }100% {  transform: translateX(100%);  background-color: rgb(154, 205, 220);  color: black; }}
+
+
+
+
+header{background-color: rgb(193, 230, 243) ; text-align: center;margin-bottom:1rem}
+
+body{background-color:rgb(193, 230, 243) ;}
+
+footer{background-color: rgb(14, 72, 93);color:whitesmoke}
+
+nav{background-color: rgb(14, 72, 93);}
+
+
+h1{font-size:5rem; color: rgb(14, 72, 93); font-family: "Moo Lah Lah", sans-serif; font-weight: 400 }
+
+h2{text-align:center; font-family: "Aladin", system-ui; font-weight: 400}
+
+h3{font-size: 1.2em; }
+
+.one{border-radius: 2rem; background-color: rgb(14, 72, 93); color:aliceblue; padding:1rem;margin:0.5rem; }
+
+.two{border-radius: 2rem; background-color: rgb(14, 72, 93); color:aliceblue; }
+
+.three{border-radius: 2rem; color: rgb(14, 72, 93); background-color:aliceblue;}
+
+.cards{text-align:center; margin-bottom:2rem; margin-top:1.5rem}
+
+
+h1+p{font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif; font-size: 2.2em;}
+
+a {color:white}
+
